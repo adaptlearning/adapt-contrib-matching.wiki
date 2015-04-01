@@ -1,6 +1,8 @@
 **Matching** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 The learner chooses their answer/s from one or more drop-downs. Upon submission, feedback is provided via the [tutor extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers.
 
+![The matching component in action.](https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/matching01.gif)
+
 ##Installation
 
 **Matching** is bundled with the [Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring). Its installation is also a part of the typical [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) installation. 
