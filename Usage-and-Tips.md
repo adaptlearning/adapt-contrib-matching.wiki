@@ -1,6 +1,3 @@
-##Usage   
-To Do: Add bullets describing situations **Matching** is good at addressing. 
-
 ###Layouts
 Single or spanned (full width).
 
