@@ -96,4 +96,4 @@ contains values for three types of answers: **Correct**, **Incorrect**, and **Pa
 
 ##Limitations
  
-No known limitations. 
+Accessibility for iOS < v9.1 is broken. Works on iOS 9.1
