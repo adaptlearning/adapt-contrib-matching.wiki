@@ -1,4 +1,4 @@
-#Matching
+# Matching
 
 **Matching** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
@@ -16,7 +16,7 @@ If one or more answers are incorrect, the user may reset their submission, and t
 
 [Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-matching/wiki/Usage-and-Tips)
 
-##Installation
+## Installation
 
 As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Matching** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
@@ -28,7 +28,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
-##Settings  
+## Settings  
 
 The settings listed below are the properties that may be configured within the authoring tool. Listed first is the name of the property as it is presented in the authoring tool. It is followed in parentheses by the property as it is used in the **Matching** source code. Finally, an explanation is provided to help the course author better utilize the property.
 
@@ -58,7 +58,7 @@ space.
 
 **Display Attempts** (`_shouldDisplayAttempts`): Determines whether or not the text set in **remainingAttemptText** and **remainingAttemptsText** will be displayed. These two attributes are part of the [core buttons](https://github.com/adaptlearning/adapt_framework/wiki/Core-Buttons) attribute group. The default is `false`.  
 
-**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `true`.  
+**Randomised Items** (`_isRandom`): Setting this value to `true` will cause the `_items` to appear in a random order each time the component is loaded. The default is `false`.  
 
 **Question Weight** (`_questionWeight`): A number which reflects the significance of the question in relation to the other questions in the course. This number is used in calculations of the final score reported to the LMS.
 
@@ -92,8 +92,3 @@ contains values for three types of answers: **Correct**, **Incorrect**, and **Pa
 >>**Partly Correct Not Final** (`notFinal`): Text that will be displayed when the submitted answer is partly correct while more attempts are permitted.   
  
 <div float align=right><a href="#top">Back to Top</a></div>
-
-
-##Limitations
- 
-Accessibility for iOS < v9.1 is broken. Works on iOS 9.1
